@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="pl" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Burger Mama</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero-header">
+        <div class="hero-grid">
+          <span class="tag">Burger Mama</span>
+
+          <div class="logo-stage" aria-label="Logo lokalu">
+            <div
+              id="logo-box"
+              class="logo-hero"
+              data-logo-src="assets/logo1.png"
+            >
+              <img
+                id="logo-img"
+                class="logo-img is-hidden"
+                alt="Logo Burger Mama"
+              />
+              <div id="logo-placeholder" class="logo-placeholder">
+                <div class="logo-title">BURGER MAMA</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="top-actions">
+            <button id="theme-toggle" type="button" aria-label="Przełącz motyw">
+              Motyw: Ciemny
+            </button>
+          </div>
+        </div>
+
+        <div
+          id="promo-banner"
+          class="promo-banner"
+          role="region"
+          aria-label="Promocje i okazje"
+        >
+          <img
+            id="banner-img"
+            class="banner-img is-hidden"
+            alt="Promocje i okazje Burger Mama"
+          />
+          <div id="banner-fallback" class="banner-fallback">
+            <span class="promo-pill">PROMOCJE / OKAZJE</span>
+            <p>Miejsce na baner — promocje, okazje, limitowane dropy.</p>
+          </div>
+        </div>
+      </header>
+
+      <main class="wrap">
+        <section class="showcase">
+          <div class="left-col">
+            <div class="card">
+              <div class="card-head">
+                <h2>Rozpiska oferty</h2>
+                <span class="muted-note">Karta główna</span>
+              </div>
+
+              <nav class="tabs" role="tablist" aria-label="Kategorie oferty">
+                <button
+                  class="tab is-active"
+                  type="button"
+                  role="tab"
+                  aria-selected="true"
+                  data-tab="burgery"
+                >
+                  Burgery
+                </button>
+                <button
+                  class="tab"
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  data-tab="zestawy"
+                >
+                  Zestawy
+                </button>
+                <button
+                  class="tab"
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  data-tab="inne"
+                >
+                  Inne
+                </button>
+              </nav>
+
+              <section id="tab-burgery" class="panel" role="tabpanel">
+                <div class="metrics">
+                  <div class="metric">
+                    <span>Od</span>
+                    <strong>26 zł</strong>
+                    <small>najniższa opcja</small>
+                  </div>
+                  <div class="metric">
+                    <span>Do</span>
+                    <strong>39 zł</strong>
+                    <small>najwyższa opcja</small>
+                  </div>
+                  <div class="metric">
+                    <span>Pozycje</span>
+                    <strong>10</strong>
+                    <small>karta wołowa</small>
+                  </div>
+                </div>
+              </section>
+
+              <section id="tab-zestawy" class="panel is-hidden" role="tabpanel">
+                <div class="metrics">
+                  <div class="metric">
+                    <span>Dopłata</span>
+                    <strong>+8 zł</strong>
+                    <small>frytki + coleslaw</small>
+                  </div>
+                  <div class="metric">
+                    <span>Od</span>
+                    <strong>34 zł</strong>
+                    <small>zakres dolny</small>
+                  </div>
+                  <div class="metric">
+                    <span>Do</span>
+                    <strong>47 zł</strong>
+                    <small>zakres górny</small>
+                  </div>
+                </div>
+              </section>
+
+              <section id="tab-inne" class="panel is-hidden" role="tabpanel">
+                <div class="metrics">
+                  <div class="metric">
+                    <span>Kapsalony</span>
+                    <strong>33–38 zł</strong>
+                    <small>zakres cenowy</small>
+                  </div>
+                  <div class="metric">
+                    <span>Burrito / Czosndog</span>
+                    <strong>18–25 zł</strong>
+                    <small>zakres cenowy</small>
+                  </div>
+                  <div class="metric">
+                    <span>Dodatki</span>
+                    <strong>7–20 zł</strong>
+                    <small>zakres cenowy</small>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <div class="card info-tile" aria-label="Informacje o lokalu">
+              <div class="info-head">
+                <h3>Informacje o lokalu</h3>
+                <div class="social-links">
+                  <a
+                    class="icon-link fb-link"
+                    href="#facebook-do-uzupelnienia"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="Facebook Burger Mama"
+                    title="Facebook"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="22"
+                      height="22"
+                      aria-hidden="true"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.5v3.2h2.8V22h3.2z"
+                      />
+                    </svg>
+                  </a>
+                  <a
+                    class="icon-link maps-link"
+                    href="#google-maps-do-uzupelnienia"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="Google Maps Burger Mama"
+                    title="Google Maps"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="22"
+                      height="22"
+                      aria-hidden="true"
+                    >
+                      <path
+                        fill="#ea4335"
+                        d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7z"
+                      />
+                      <circle cx="12" cy="9" r="2.7" fill="#ffffff" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-meta">
+                <div><strong>Telefon:</strong> do uzupełnienia</div>
+                <div><strong>Adres:</strong> do uzupełnienia</div>
+              </div>
+
+              <ul class="hours-list">
+                <li><span>Poniedziałek</span><strong>11:00–20:00</strong></li>
+                <li><span>Wtorek</span><strong>11:00–20:00</strong></li>
+                <li><span>Środa</span><strong>11:00–20:00</strong></li>
+                <li><span>Czwartek</span><strong>11:00–20:00</strong></li>
+                <li><span>Piątek</span><strong>11:00–20:00</strong></li>
+                <li><span>Sobota</span><strong>11:00–20:00</strong></li>
+                <li><span>Niedziela</span><strong>12:00–20:00</strong></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card carousel-card">
+            <div class="carousel-top">
+              <span id="slide-badge" class="badge">Menu 3</span>
+              <span id="slide-status" class="counter">1 / 4</span>
+            </div>
+
+            <div class="viewer-stage">
+              <img id="slide-img" class="viewer-img is-hidden" alt="" />
+              <div id="slide-fallback" class="art-placeholder">
+                <h3 id="slide-title">Menu 3 — Burgery</h3>
+                <p id="slide-desc">Podgląd planszy</p>
+              </div>
+            </div>
+
+            <div id="slide-dots" class="dots" aria-label="Wybór planszy"></div>
+
+            <div class="carousel-actions">
+              <button id="prev-slide" type="button">← Poprzednie</button>
+              <button id="next-slide" type="button">Następne →</button>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="card gallery-section"
+          aria-label="Zdjęcia według kategorii"
+        >
+          <div class="gallery-head">
+            <h2>Zdjęcia</h2>
+            <span class="counter"></span>
+          </div>
+
+          <nav
+            class="gallery-filters"
+            role="tablist"
+            aria-label="Kategorie zdjęć"
+          >
+            <button
+              class="cat-btn is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-cat="burgery"
+            >
+              Burgery
+            </button>
+            <button
+              class="cat-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-cat="kapsalony"
+            >
+              Kapsalony
+            </button>
+            <button
+              class="cat-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-cat="pity"
+            >
+              Pity
+            </button>
+            <button
+              class="cat-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-cat="napoje"
+            >
+              Napoje
+            </button>
+            <button
+              class="cat-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-cat="dodatki"
+            >
+              Dodatki
+            </button>
+          </nav>
+
+          <div id="gallery-row" class="gallery-row" aria-live="polite"></div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div>
+          <strong>Kontakt:</strong> tel. do uzupełnienia ·
+          <a href="#facebook-do-uzupelnienia">Facebook</a> ·
+          <a href="#google-maps-do-uzupelnienia">Google Maps</a>
+        </div>
+        <div>
+          Wykonawca:
+          <a href="mailto:rapczun.szymon@gmail.com">rapczun.szymon@gmail.com</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
